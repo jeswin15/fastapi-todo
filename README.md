@@ -27,25 +27,27 @@ Swagger documentation:
 
 You may test the complete working of this API using Swagger UI or Postman.
 
-🛠️ Tech Stack
-Component	Technology
-Framework	FastAPI
-Language	Python
-Database	PostgreSQL
-ORM	SQLAlchemy
-Deployment	Render
-API Testing	Postman
-📡 API Endpoints
+| Component   | Technology |
+| ----------- | ---------- |
+| Framework   | FastAPI    |
+| Language    | Python     |
+| Database    | PostgreSQL |
+| ORM         | SQLAlchemy |
+| Deployment  | Render     |
+| API Testing | Postman    |
+
 
 Below are the available routes in this API.
 You can test all of them live:
 
-Method	Endpoint	Description
-GET	/todos	Get All Todos
-POST	/todos	Create a Todo
-GET	/todo_one/{todo_id}	Get One Todo by ID
-PUT	/todos/{todo_id}	Update a Todo
-DELETE	/todos/{todo_id}	Delete a Todo
+| Method     | Endpoint              | Description        |
+| ---------- | --------------------- | ------------------ |
+| **GET**    | `/todos`              | Get All Todos      |
+| **POST**   | `/todos`              | Create a Todo      |
+| **GET**    | `/todo_one/{todo_id}` | Get One Todo by ID |
+| **PUT**    | `/todos/{todo_id}`    | Update a Todo      |
+| **DELETE** | `/todos/{todo_id}`    | Delete a Todo      |
+
 
 You may test the working of each API directly using the live URL or through Postman.
 
@@ -64,4 +66,5 @@ Delete Todo
 PostgreSQL database integration
 
 Auto-generated documentation with Swagger
+
 
